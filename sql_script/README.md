@@ -5,7 +5,7 @@
 ## 二、技术栈
 数据处理：MySQL 8.0 + Navicat
 可视化工具：FineBI
-辅助工具：codex（辅助大屏优化、撰写业务分析报告）
+辅助工具：codex（辅助大屏优化）
 
 ## 三、项目完整流程
 1. 数据入库：原始CSV数据导入MySQL生成原始数据表 `bank_origin`
