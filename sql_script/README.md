@@ -22,7 +22,7 @@
 
 ## 五、项目成果展示
 ### 可视化大屏截图
-![银行客户流失分析大屏](./finebi_resource/银行流失分析大屏_完整截图.png)
+![数据化大屏](."C:\Users\31275\Desktop\sql_script\数据化大屏\可视化大屏截图.png")
 
 ## 六、项目复现步骤
 1. 将`data_backup`内CSV导入MySQL，执行`sql_script`内两段SQL生成清洗表与指标视图
